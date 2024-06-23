@@ -1,0 +1,188 @@
+/*h1{
+    text-align: center;
+}
+.hotels{
+    display : grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 200px 200px 200px;
+    margin-top : 50px;
+    margin-left :50px;
+    div{
+        margin : 5px
+    }
+
+}
+    form{
+    display: flex;
+    input{
+        width : 300px;
+        height:20px;
+        margin : 10px;
+        position : relative;
+        top : 5px;
+        border : 1px solid rgba(59, 168, 211, 0.977);
+        :hover{
+            border : 1px solid rgba(59, 168, 211, 0.977);
+        }
+    }
+    label{
+        position : relative;
+        top : 16px;
+        margin-right : 5px;
+    }
+}*/
+
+#blockpage{
+  position :relative;
+  top : 50px;
+  left : 120px;
+  z-index: 1;
+  width : 1200px;
+  color : white;
+  border-radius: 10px 10px 10px 10px;
+  /*background : linear-gradient(to right, #7a0fa555, #5c93f26b); */
+  background : linear-gradient(to left, rgba(14, 139, 217, 0.682), rgba(4, 82, 4, 0.677));
+
+}
+h1{
+  position : relative;
+  left : 360px;
+
+}
+.centre{
+  text-align: center;
+}
+.centre :nth-child(2){
+  margin-top : 50px;
+  font-size: 1.1em;
+}
+
+.titre{
+  display : flex;
+  /*background:linear-gradient(to right, #159ed0, #4dad1a);*/
+
+}
+button{
+  border: none;
+  font-size : 1.1em;
+  border-radius:3px;
+  margin-bottom: 8px;
+  color :white;
+  /*background:linear-gradient(to right, #159ed07e, #4dad1a7e);*/
+  background-color : rgba(14, 139, 217, 0.682);
+}
+button:hover{
+  transition: transform 300ms;
+  transform: scale(1.1);
+}
+.connexion{
+  margin-top: 30px;
+  width: 150px;
+  position : relative;
+  left : 50px;
+}
+
+
+
+#forms{
+  display: flex;
+  padding-top : 15px;
+  padding-right: 30px;
+  width:1000px;
+  color: white;
+  border-radius: 10px;
+  background:  linear-gradient(to right, rgba(128, 0, 0, 0.455), rgba(2, 2, 55, 0.689));
+  z-index: 2;
+  position :relative;
+  left : 75px;
+}
+
+input{
+  width:250px;
+  height: 30px;
+  border :none;
+  color: white;
+  font-size: 0.8em;
+  margin-bottom: 10px;
+  border-bottom: 3px solid rgb(255, 255, 255);
+  background-color : rgba(255, 255, 255, 0.184);
+  border-radius: 2px 2px 2px 2px;
+
+}
+input:focus{
+  outline : none;
+}
+input::placeholder{
+  color : white;
+}
+a{
+  text-decoration: none;
+  color : white;
+  position :relative;
+  bottom : 10px;
+  left : 10px;
+}
+
+.btn-ad{
+  width:200px;
+  margin-top: 15px;
+  margin-right : 15px;
+  margin-bottom: 50px;
+  margin-left:30px;
+
+}
+.btn-prof{
+  width:200px;
+  margin-top: 15px;
+  margin-right : 15px;
+  margin-bottom: 50px;
+  margin-left:30px;
+}
+.btn-etu{
+  width:200px;
+  margin-top: 15px;
+  margin-right : 15px;
+  margin-bottom: 50px;
+  margin-left:30px;
+}
+.formadmin{
+  margin-right : 75px;
+  margin-left : 55px;
+}
+
+
+.formprof{
+  margin-right : 75px;
+}
+.admin{
+display: flex;
+flex-direction:column;
+width:255px;
+}
+.prof{
+  display: flex;
+  flex-direction:column;
+  width: 255px;
+}
+.etudiant{
+  display: flex;
+  flex-direction:column;
+  width: 255px;
+}
+img{
+  width : 75px;
+  position:relative;
+  left : 90px;
+  bottom : 25px;
+}
+.liens{
+  display: flex;
+  margin-top : 20px;
+  padding-left: 10px;
+}
+.large{
+  margin-right : 10px;
+}
+a:hover{
+  color : rgb(0, 0, 0);
+}

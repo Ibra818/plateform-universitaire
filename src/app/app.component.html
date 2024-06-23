@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculté de Droit Public</title>
+</head>
+<body>
+ <div id="blockpage">
+  <div class="titre">
+    <h1>Faculté de Droit Public (FDPu)</h1>
+    <img src="./assets/">
+  </div>
+  <div class="centre">
+    <p >Bienvenue sur la plateforme universitaire de la faculté de Droit public et International</p>
+    <p >Se connecter en tant que : </p>
+  </div>
+
+
+    <!--Les formulaires-->
+<div id="forms" >
+
+   <!--formulaire Administration-->
+   <div class="formadmin">
+
+    <button class="btn-ad" (click) ="showAdform()">Administrateur</button>
+
+    <form [formGroup] = "form"  (submit) = submitAdmin() class="admin" *ngIf="btnAd" method="Post" >
+
+      <input formControlName="matricule" type="text" name="admin-matricule" placeholder="Matricule Admin"> <br>
+
+      <input formControlName="password" type="password" name="ad-password" placeholder="Password">
+
+      <button type="submit" class="connexion">Connexion</button>
+
+    </form>
+
+  </div>
+
+  <!--formulaire Proffesseurs-->
+  <div class="formprof">
+
+    <button class="btn-prof" (click) = "showProfform()">Professeur</button>
+
+    <form action="" method="post" class="prof" *ngIf="btnProf" >
+
+      <input type="text" name="id-prof" placeholder="ID Professeur"><br>
+
+      <input type="password" name="p-password" placeholder="Password">
+
+      <button type="submit" class="connexion">Connexion</button>
+
+    </form>
+
+    </div>
+
+    <!--formulaire etudiant-->
+  <div class="formetu">
+
+    <button class="btn-etu" (click) = "showEtuform()">Etudiant</button>
+
+    <form action="" method="post" class="etudiant" *ngIf="btnEtu">
+
+      <input type="text" name="id-etu" placeholder="ID Etudiant"><br>
+
+      <input type="password" name="etu-password" placeholder="Password">
+
+      <button type="submit" class="connexion">Connexion</button>
+
+    </form>
+
+  </div>
+
+</div>
+<div class="liens">
+  <div class="large">
+    <a href="">Mot de passe oublié? </a>
+  </div>
+  <div>
+    <a href="">|  S'inscrire</a>
+  </div>
+</div>
+
+
+
+<router-outlet></router-outlet>
+ </div>
+</body>
+</html>
