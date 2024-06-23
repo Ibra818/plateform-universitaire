@@ -25,7 +25,7 @@
 
     <button class="btn-ad" (click) ="showAdform()">Administrateur</button>
 
-    <form [formGroup] = "form"  (submit) = submitAdmin() class="admin" *ngIf="btnAd" method="Post" >
+    <form [formGroup] = "form"  (submit) = submitAdmin() class="admin" *ngIf="btnAd" >
 
       <input formControlName="matricule" type="text" name="admin-matricule" placeholder="Matricule Admin"> <br>
 
